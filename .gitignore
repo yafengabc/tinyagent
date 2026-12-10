@@ -1,0 +1,17 @@
+# build outputs
+ta.exe
+ta-gui.exe
+*.exe
+*.test
+*~
+
+# local agent data and separate workspaces
+.agent/
+.tinyagent/
+dasm/
+new/
+
+# editors / logs
+.idea/
+.vscode/
+*.log
